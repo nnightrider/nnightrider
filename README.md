@@ -1,6 +1,7 @@
 <div align='center'>
       
 ![](https://komarev.com/ghpvc/?username=nnightrider&label=+✦+++&color=8d42f4) 
+
 <br>
 
 ![art by eggsons](https://file.garden/ZmtEuA_82UkbgtiL/Illustration23.png)
@@ -9,7 +10,7 @@
 
 <strong>wemmbu</strong> ou <strong>gambit</strong>⠀ ⠀he/any/void
 <br>
-c * h encouraged⠀ ⠀w2i
+c * h encouraged ⠀w2i
 <details>
   <summary>extra</summary>
 hi
